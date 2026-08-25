@@ -1,0 +1,7 @@
+out/
+*.class
+data/transactions.log
+.idea/
+*.iml
+.vscode/
+.DS_Store

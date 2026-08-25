@@ -1,0 +1,4 @@
+[2026-08-20 22:45:33] MATCHED | Patient A (A+, Emergency) -> Unit U1005 (A+, exp 2026-08-30) | Strategy: Strict Match
+[2026-08-20 22:45:33] NO MATCH | Patient B (AB+, Urgent) | Reason: No compatible stock available | Strategy: Strict Match
+[2026-08-20 22:45:33] MATCHED | mogus san!! (A+, Urgent) -> Unit U1003 (A+, exp 2026-09-04) | Strategy: Strict Match
+[2026-08-20 22:45:33] MATCHED | Patient C (B+, Routine) -> Unit U1007 (B+, exp 2026-09-01) | Strategy: Strict Match
